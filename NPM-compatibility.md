@@ -1,0 +1,1 @@
+On Windows, the latest version of NPM isn't compatible with this project. Try installing one from before 2018, such as v0.9.9
